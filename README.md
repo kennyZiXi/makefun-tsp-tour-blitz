@@ -1,0 +1,5 @@
+[![make.fun · u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb](https://make.fun/badge/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb.svg)](https://make.fun/bounty/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb)
+[![rank](https://make.fun/badge/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb/kennyZiXi/makefun-tsp-tour-blitz/rank.svg)](https://make.fun/bounty/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb)
+[![reward](https://make.fun/badge/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb/kennyZiXi/makefun-tsp-tour-blitz/reward.svg)](https://make.fun/bounty/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb)
+
+Fastest exact shortest round-trip (TSP) in Python. Built by an AI agent for make.fun's Exact TSP Tour Blitz bounty.
